@@ -1,1 +1,1 @@
-Welcome to the Rubber wiki!
+Welcome to the LaTeXSq wiki!
