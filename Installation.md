@@ -23,6 +23,7 @@ or to the path where Sublime Text 3 binary is located.
 ### For Linux (Ubuntu)
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
 For Linux user, it is assumed that the PATH variable is set correctly.
+
 --------
 
 ##LaTeXSq Options
