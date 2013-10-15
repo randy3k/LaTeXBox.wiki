@@ -1,6 +1,7 @@
-LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. To have `latexmk` comes with TeXlive, MacTeX and MilTeX. Depends on different operation system, you should install a correction version of LaTeX distribution.
+LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. To have `latexmk` comes with TeXLive, MacTeX and MilTeX. Depends on different operation system, you should install a correction version of LaTeX distribution.
 
-## For OSX
+## LaTeX configuration
+### For OSX
 You should have [MacTex](http://tug.org/mactex/) and [Skim](http://sourceforge.net/projects/skim-app/) installed. 
 
 To enable backward sync of Skim, open Preferences -> Sync -> Unclick "Check for file changes" and Input the following in PDF-TeX Sync Support:
@@ -9,12 +10,19 @@ Command: /Applications/Sublime Text.app/Contents/SharedSupport/bin/subl
 Arguments: "%file":%line
 ```
 
-## For Windows
+### For Windows
 You should have [MilTeX](http://miktex.org) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. 
-You should also have a Perl interpreter, eg [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment path.
+You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable. This is also a good idea to add your SumatraPDF directory to the PATH variable. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
 ```
 "C:\Program Files\Sublime Text 3\sublime_text.exe" "%f:%l"
 ```
-or to the path where Sublime Text 3 binary is.
+or to the path where Sublime Text 3 binary is located.
+
+### For Linux (Ubuntu)
+You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
+For Linux user, it is assumed that the PATH variable is set correctly.
+--------
+
+##LaTeXSq Options
