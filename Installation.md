@@ -11,6 +11,7 @@ Arguments: "%file":%line
 
 ## For Windows
 You should have [MilTeX](http://miktex.org) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. 
+You should also have a Perl interpreter, eg [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment path.
 
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
 ```
