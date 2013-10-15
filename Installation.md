@@ -1,0 +1,1 @@
+LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. To have `latexmk` comes with TeXlive, MacTeX and MilTeX. Depends on different operation system, you should install a correction version of LaTeX distribution.
