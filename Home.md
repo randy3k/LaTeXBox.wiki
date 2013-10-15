@@ -1,10 +1,10 @@
 LaTeXSq is a multi-platfrom LaTeX plugin for Sublime Text 3. It works on OSX, Windows and Linux (Ubuntu).
 
 ##Installation
-[Here](Installation)
+[Here](wiki/Installation)
 
 ##User Manual
-[Here](User Manual)
+[Here](wiki/User Manual)
 
 ##License
 This program is free software; you can redistribute it and/or
