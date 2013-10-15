@@ -1,3 +1,5 @@
+`C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
+
 ### Build and Clean
 `C-b` - Building the Project
 
