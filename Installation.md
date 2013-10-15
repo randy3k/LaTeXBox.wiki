@@ -8,3 +8,12 @@ To enable backward sync of Skim, open Preferences -> Sync -> Unclick "Check for 
 Command: /Applications/Sublime Text.app/Contents/SharedSupport/bin/subl
 Arguments: "%file":%line
 ```
+
+## For Windows
+You should have [MilTeX](http://miktex.org) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. 
+
+To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
+```
+"C:\Program Files\Sublime Text 3\sublime_text.exe" "%f:%l"
+```
+or to the path where Sublime Text 3 binary is.
