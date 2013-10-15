@@ -25,5 +25,6 @@ You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) in
 For Linux user, it is assumed that the PATH variable is set correctly.
 
 --------
+To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/randy3k/LaTeXSq/wiki/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created, if `latexmk` is working. If not, it means that your LaTeX engine is not properly installed.
 
 ##LaTeXSq Options
