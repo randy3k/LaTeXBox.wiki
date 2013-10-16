@@ -26,12 +26,23 @@ To enable backward sync of SumatraPDF, click Settings > Advanced Options, set In
 or to the path where Sublime Text 3 binary is located.
 
 ### For Linux (Ubuntu)
-You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
-For Linux user, it is assumed that the PATH variable is set correctly.
+You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
+Forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
 To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/randy3k/LaTeXSq/wiki/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created, if `latexmk` is working. If not, it means that your LaTeX engine is not properly installed.
 
 ##LaTeXSq Options
 
-to be completed
+### For Linux
+It may happen that LaTeXSq fails to find the sublime binary and python binary. Put the following in your user "LaTeXSq.sublime-settings" file.
+```
+{
+	"linux": {
+		// path to sublime
+		"sublime": "subl",
+		// path to python2
+		"python": "python"
+	}
+}
+```
