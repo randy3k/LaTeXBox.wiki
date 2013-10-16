@@ -31,6 +31,8 @@ There are two ways to set up a project.
   }
 }
 ```
+You should change the path and the name of the main file .
+
 2. Add the following line to each of the sub files
 ```
 !TEX root = main.tex
