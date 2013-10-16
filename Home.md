@@ -11,6 +11,7 @@ LaTeXSq is a multi-platfrom LaTeX plugin for Sublime Text 3. It works on OSX, Wi
 * Automatch for (), [], {}, &#92;(&#92;), &#92;[&#92;], &#92;{&#92;}, \left\right pairs, $$ and quotation marks.
 * Multi files project support
 * Comprehensive LaTeX syntax
+* Most important: open source
 
 ##[Installation](wiki/Installation)
 
