@@ -36,7 +36,7 @@ There are two ways to set up a project.
 
 2. Add the following line to each of the sub files
 ```
-!TEX root = main.tex
+%!TEX root = main.tex
 ```
 
 ## 3. LaTeX Commands
