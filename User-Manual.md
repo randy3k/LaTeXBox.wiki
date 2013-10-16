@@ -46,6 +46,7 @@ There are two ways to set up a project.
  * If the cursor is at an empty line, this command will close any unclosed environment.
 
 ## 4. AutoMatch Pairs
+The following is activated when `auto_match_enabled` is `true`.
 
 * The following pairs are auto matched: (), [], {}, &#92;(&#92;), &#92;[&#92;], &#92;{&#92;}, and $$.
 * Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., 'foo' becomes \`foo' and "foo" becomes ``foo''.
