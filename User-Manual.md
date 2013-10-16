@@ -40,7 +40,7 @@ There are two ways to set up a project.
 ### AutoCompletion 
 * `C-l, x` - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
  * \include or \input - provide a list of *.tex files
- * \bibliography - provide a list of bib files
+ * \bibliography - provide a list of *.bib files
  * \ref - search over the whole project for available labels
- * \cite - search over the bib files in for citations
- * If the cursor is at am empty line, this command will close any unclosed environment.
+ * \cite - search over the bib files for citations
+ * If the cursor is at an empty line, this command will close any unclosed environment.
