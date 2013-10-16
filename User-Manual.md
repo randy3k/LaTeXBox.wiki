@@ -53,6 +53,7 @@ There are two ways to set up a project.
  * two ('s consecutively will become \left(\right)
  * two ['s become \left[\right]
  * two {'s become \left\{\right\}
-Note: AutoMatch will create fields, by pressing `tab`, the cursor will move to the end of the pair.
+
+_Note: AutoMatch will create fields. The cursor will move to the end of the pair by pressing `tab`._
 
 ## 5. Math Commands
