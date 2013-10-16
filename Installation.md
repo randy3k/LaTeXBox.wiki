@@ -4,7 +4,7 @@ __________
 
 ## LaTeX configuration
 
-LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. It comes with TeXLive, MacTeX and MilTeX. Depends on different operation system, you should install a correction version of LaTeX distribution and a relevant PDF viewer.
+LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. It comes with TeXLive, MacTeX and MilTeX. Depends on different operation system, you should install a correct version of LaTeX distribution and a relevant PDF viewer.
 
 ### For OSX
 You should have [MacTex](http://tug.org/mactex/) and [Skim](http://sourceforge.net/projects/skim-app/) installed. 
