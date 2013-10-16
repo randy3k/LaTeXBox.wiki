@@ -1,14 +1,14 @@
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
-* `C-b` - Building the Project
+* `C-b` - building the project
 
-* `C-Shift-b` - Clean all auxiliary files
+* `C-Shift-b` - clean all auxiliary files
 
 ### View and Sync
-* `C-l,v` - View the PDF file
+* `C-l,v` - view the PDF file
 
-* `C-l,j` or `C-Shift-Click` - Sync with the PDF file
+* `C-l,j` or `C-Shift-Click` - forward sync with the PDF file
 
 ## 2. Project Setup
 
@@ -32,7 +32,7 @@ There are two ways to set up a project.
   }
 }
 ```
- You should change the path and the name of the main file.
+ You should change the folder path and the name of the main file.
 
 2. Add the following line to each of the sub files
 ```
