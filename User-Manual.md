@@ -46,9 +46,9 @@ There are two ways to set up a project.
  * If the cursor is at an empty line, this command will close any unclosed environment.
 
 ## 4. AutoMatch Pairs
-* The following pairs are auto matched: `()`, `[]`, `{}`, `\(\)`, `\[\]`, `\{\}` and `$$`.
-* Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., `'foo'` becomes `` `foo'`` and `"foo"` becomes ``` ``foo''```.
-* In Math mode, hit two `(`'s consecutively will become `\left(\right)`, two `[`'s become `\left[\right]` and 
-two `{`'s become `\left\{\right\}`.
+* The following pairs are auto matched: (), [], {}, &#92;(&#92;), &#92;[&#92;], \{\} and $$.
+* Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., 'foo' becomes \`foo' and "foo" becomes ``foo''.
+* In Math mode, hit two ('s consecutively will become \left(\right), two ['s become \left[\right] and 
+two {'s become \left\{\right\}.
 
 ## 5. Math Commands
