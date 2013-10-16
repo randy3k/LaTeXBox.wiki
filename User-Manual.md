@@ -12,8 +12,8 @@
 
 ## 2. Project Setup
 
-There are two ways to set up a project. 
-* 1. Create a Sublime project and edit project
+There are two ways to set up a project.  
+1. Create a Sublime project and edit project
 ```
 {
   "folders": [
@@ -31,9 +31,16 @@ There are two ways to set up a project.
   }
 }
 ```
-* 2. Add the following line to each of the sub files
+2. Add the following line to each of the sub files
 ```
 !TEX root = main.tex
 ```
 
-## 3. LaTeX Commands
+## 3. LaTeX Command 
+### AutoCompletion 
+* `C-l, x` - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
+ * \include or \input - provide a list of *.tex files
+ * \bibliography - provide a list of bib files
+ * \ref - search over the whole project for available labels
+ * \cite - search over the bib files in for citations
+ * If the cursor is at am empty line, this command will close any unclosed environment.
