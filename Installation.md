@@ -34,6 +34,8 @@ To test whether `latexmk` is well set up, download this [sample](https://raw.git
 
 ##LaTeXSq Options
 
+`"forward_sync_on_sucess" : true` - forward sync on success complication
+
 ### For Linux
 It may happen that LaTeXSq fails to find the sublime binary and python binary. Put the following in your user "LaTeXSq.sublime-settings" file.
 ```
