@@ -20,7 +20,12 @@ There are two ways to set up a project.
     {
       // path to the project directory
       "path": ".", 
-      "file_exclude_patterns": ["*.pdf", "*.aux", "*.dvi", "*.lis", "*.blg", "*.bbl", "*.toc", "*.idx", "*.ind", "*.ilg", "*.thm", "*.out", "*.fdb_latexmk", "*.fls", "*.synctex.gz", "*.nav", "*.snm"]
+      "file_exclude_patterns": [ "*.pdf", "*.aux", "*.dvi", "*.lis", 
+                                 "*.blg", "*.bbl", "*.toc", "*.idx", 
+                                 "*.ind", "*.ilg", "*.thm", "*.out", 
+                                 "*.fdb_latexmk", "*.fls", "*.synctex.gz", 
+                                 "*.nav", "*.snm"
+                                 ]
     }
   ],
   // the root file
