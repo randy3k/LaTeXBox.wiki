@@ -18,18 +18,17 @@ There are two ways to set up a project.
 {
   "folders": [
     {
-      // path to the project directory
-      "path": ".", 
-      "file_exclude_patterns": [ "*.pdf", "*.aux", "*.dvi", "*.lis", 
-                                 "*.blg", "*.bbl", "*.toc", "*.idx", 
-                                 "*.ind", "*.ilg", "*.thm", "*.out", 
-                                 "*.fdb_latexmk", "*.fls", "*.synctex.gz", 
-                                 "*.nav", "*.snm"
-                                 ]
+      "path": ".",
+      "file_exclude_patterns": [
+        "*.pdf", "*.aux", "*.dvi", "*.lis", "*.blg", "*.bbl", "*.toc",
+        "*.idx", "*.ind", "*.ilg", "*.thm", "*.out", "*.fdb_latexmk",
+        "*.fls", "*.synctex.gz", "*.nav", "*.snm"
+        ]
     }
   ],
-  // the root file
-  "settings": {"TEXroot": "main.tex"} 
+  "settings": {
+    "TEXroot": "main.tex"
+  }
 }
 ```
 * 2. Add the following line to each of the sub files
