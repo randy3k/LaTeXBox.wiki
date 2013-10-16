@@ -8,6 +8,7 @@ LaTeXSq is a multi-platfrom LaTeX plugin for Sublime Text 3. It works on OSX, Wi
 * Automatic process of generating a LaTeX document by using `latexmk`
 * AutoCompletion for \ref, \cite, \include, \input, \includegrpahics etc...
 * Backward and forward sync of different PDF viewers
+* Automatch for (), {}, [], \(\), \{\}, \[\], \left\right pairs, $ and $$
 * Multi files project support
 * Comprehensive LaTeX syntax
 
