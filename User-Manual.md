@@ -90,7 +90,7 @@ Commands     | Mappings          | Commands     | Mappings          | Commands  
 `` ` ``, `a` | `\alpha`          | `` ` ``, `i` | `\iota`           | `` ` ``, `s` | `\sigma`          |
 `` ` ``, `b` | `\beta`           | `` ` ``, `k` | `\kappa`          | `` ` ``, `t` | `\tau`            |
 `` ` ``, `g` | `\gamma`          | `` ` ``, `l` | `\lambda`         | `` ` ``, `u` | `\upsilon`        |
-`` ` ``, `d` | `\delta`          | `` ` ``, `m` | `\mu`             | `` ` ``, `f` | `\varphi          |
+`` ` ``, `d` | `\delta`          | `` ` ``, `m` | `\mu`             | `` ` ``, `f` | `\varphi`         |
 `` ` ``, `e` | `\varepsilon`     | `` ` ``, `n` | `\nu`             | `` ` ``, `c` | `\chi`            |
 `` ` ``, `z` | `\zeta`           | `` ` ``, `x` | `\xi`             | `` ` ``, `y` | `\psi`            |
 `` ` ``, `h` | `\eta`            | `` ` ``, `p` | `\pi`             | `` ` ``, `w` | `\omega`          |
