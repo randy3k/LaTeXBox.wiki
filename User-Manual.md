@@ -1,3 +1,4 @@
+
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
@@ -15,6 +16,7 @@
 There are two ways to set up a project.  
 
 1. Create a Sublime project and edit project
+
 ```
 {
   "folders": [
@@ -32,6 +34,7 @@ There are two ways to set up a project.
   }
 }
 ```
+
  You should change the folder path and the name of the main file.
 
 2. Add the following line to each of the sub files
@@ -58,6 +61,55 @@ The following is activated when `auto_match_enabled` is `true`.
  * two ['s become \left[\right]
  * two {'s become \left\{\right\}
 
-_Note: AutoMatch will create fields. The cursor will move to the end of the pair by pressing `tab`._
+_Note: AutoMatch will create fields. The cursor will move to the end of the pair when pressing `tab`._
 
 ## 5. Math Commands
+
+Math Commands are only valid in math environment, eg, $$, &#92;[ &#92;] or \begin{equation},
+\end{equation}.
+These Math Commands are similar to those of vim-latex plugin (if you know what I am talking about).
+
+_Note: Math Commands will create fields. The cursor will move to next field when pressing `tab`._
+
+###Math Symbols
+
+<table border="1">
+        <tr>
+          <td><span style="font-weight: bold;">Commands</span></td>
+          <td><span style="font-weight: bold;">Mappings</span></td>
+        </tr>
+        <tr>
+          <td>`_`, `_`</td>
+          <td>`_{}`</td>
+        </tr>
+        <tr>
+          <td>&nbsp;`^`, `^` </td>
+          <td>`^{}`</td>
+        </tr>
+        <tr>
+          <td>`.`, `.`, `.`</td>
+          <td>`\dots`</td>
+        </tr>
+        <tr>
+          <td>`` ` ``, `/`</td>
+          <td>`\frac{}{}`</td>
+        </tr>
+        <tr>
+          <td>`` ` ``, `0`</td>
+          <td>`\varnothing`</td>
+        </tr>
+        <tr>
+          <td>`` ` ``, `2`</td>
+          <td>`\sqrt{}`</td>
+        </tr>
+        <tr>
+          <td>`` ` ``, `6`</td>
+          <td>`\partial`</td>
+        </tr>
+        <tr>
+          <td>`` ` ``, `8`</td>
+          <td>`\infity`</td>
+        </tr>
+    </table>
+
+###Greak letters
