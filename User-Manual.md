@@ -1,4 +1,3 @@
-
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
@@ -88,15 +87,14 @@ Commands | Mappings
 
 Commands     | Mappings          | Commands     | Mappings          | Commands     | Mappings          |
 --------     | ----------------- | --------     | ----------------- | --------     | ----------------- |
-`` ` ``, `a` | `\alpha`          | `` ` ``, `l` | `\lambda`         | `` ` ``, `f` | `\phi`            |
-`` ` ``, `b` | `\beta`           | `` ` ``, `m` | `\mu`             | `` ` ``, `c` | `\chi`            |
-`` ` ``, `g` | `\gamma`          | `` ` ``, `n` | `\nu`             | `` ` ``, `y` | `\psi`            |
-`` ` ``, `d` | `\delta`          | `` ` ``, `x` | `\xi`             | `` ` ``, `w` | `\omega`          |
-`` ` ``, `e` | `\varepsilon`     | `` ` ``, `p` | `\pi`             |              |                   |
-`` ` ``, `h` | `\eta`            | `` ` ``, `r` | `\rho`            |              |                   |
-`` ` ``, `q` | `\theta`          | `` ` ``, `s` | `\sigma`          |              |                   |
-`` ` ``, `i` | `\iota`           | `` ` ``, `t` | `\tau`            |              |                   |
-`` ` ``, `k` | `\kappa`          | `` ` ``, `u` | `\upsilon`        |              |                   |
+`` ` ``, `a` | `\alpha`          | `` ` ``, `i` | `\iota`           | `` ` ``, `s` | `\sigma`          |
+`` ` ``, `b` | `\beta`           | `` ` ``, `k` | `\kappa`          | `` ` ``, `t` | `\tau`            |
+`` ` ``, `g` | `\gamma`          | `` ` ``, `l` | `\lambda`         | `` ` ``, `u` | `\upsilon`        |
+`` ` ``, `d` | `\delta`          | `` ` ``, `m` | `\mu`             | `` ` ``, `f` | `\phi`            |
+`` ` ``, `e` | `\varepsilon`     | `` ` ``, `n` | `\nu`             | `` ` ``, `c` | `\chi`            |
+`` ` ``, `z` | `\zeta`           | `` ` ``, `x` | `\xi`             | `` ` ``, `y` | `\psi`            |
+`` ` ``, `h` | `\eta`            | `` ` ``, `p` | `\pi`             | `` ` ``, `w` | `\omega`          |
+`` ` ``, `q` | `\theta`          | `` ` ``, `r` | `\rho`            |              |                   |       
 
 
 Commands | Mappings
@@ -108,6 +106,7 @@ Commands | Mappings
 `` ` ``, `X` | `\Xi`  
 `` ` ``, `P` | `\Pi`         
 `` ` ``, `S` | `\Sigma`       
+`` ` ``, `Y` | `\Upsilon` 
 `` ` ``, `F` | `\Phi`        
 `` ` ``, `Y` | `\Psi`       
 `` ` ``, `W` | `\Omega`   
