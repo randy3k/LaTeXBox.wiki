@@ -73,43 +73,43 @@ _Note: Math Commands will create fields. The cursor will move to next field when
 
 ###Math Symbols
 
-<table border="1">
-        <tr>
-          <td><span style="font-weight: bold;">Commands</span></td>
-          <td><span style="font-weight: bold;">Mappings</span></td>
-        </tr>
-        <tr>
-          <td>`_`, `_`</td>
-          <td>`_{}`</td>
-        </tr>
-        <tr>
-          <td>&nbsp;`^`, `^` </td>
-          <td>`^{}`</td>
-        </tr>
-        <tr>
-          <td>`.`, `.`, `.`</td>
-          <td>`\dots`</td>
-        </tr>
-        <tr>
-          <td>`` ` ``, `/`</td>
-          <td>`\frac{}{}`</td>
-        </tr>
-        <tr>
-          <td>`` ` ``, `0`</td>
-          <td>`\varnothing`</td>
-        </tr>
-        <tr>
-          <td>`` ` ``, `2`</td>
-          <td>`\sqrt{}`</td>
-        </tr>
-        <tr>
-          <td>`` ` ``, `6`</td>
-          <td>`\partial`</td>
-        </tr>
-        <tr>
-          <td>`` ` ``, `8`</td>
-          <td>`\infity`</td>
-        </tr>
-    </table>
+Commands | Mappings
+--------|-----------------
+`_`, `_`      | `_{}`
+`^`, `^`      | `^{}`
+`.`, `.`, `.` | `\dots`
+`` ` ``, `/`  | `\frac{}{}`
+`` ` ``, `0`  | `\varnothing`
+`` ` ``, `2`  | `\sqrt{}`
+`` ` ``, `6`  | `\partial`
+`` ` ``, `8`  | `\infity`
 
 ###Greak letters
+
+Commands     | Mappings          | Commands     | Mappings          | Commands     | Mappings          |
+--------     | ----------------- | --------     | ----------------- | --------     | ----------------- |
+`` ` ``, `a` | `\alpha`          | `` ` ``, `l` | `\lambda`         | `` ` ``, `f` | `\phi`            |
+`` ` ``, `b` | `\beta`           | `` ` ``, `m` | `\mu`             | `` ` ``, `c` | `\chi`            |
+`` ` ``, `g` | `\gamma`          | `` ` ``, `n` | `\nu`             | `` ` ``, `y` | `\psi`            |
+`` ` ``, `d` | `\delta`          | `` ` ``, `x` | `\xi`             | `` ` ``, `w` | `\omega`          |
+`` ` ``, `e` | `\varepsilon`     | `` ` ``, `p` | `\pi`             |              |                   |
+`` ` ``, `h` | `\eta`            | `` ` ``, `r` | `\rho`            |              |                   |
+`` ` ``, `q` | `\theta`          | `` ` ``, `s` | `\sigma`          |              |                   |
+`` ` ``, `i` | `\iota`           | `` ` ``, `t` | `\tau`            |              |                   |
+`` ` ``, `k` | `\kappa`          | `` ` ``, `u` | `\upsilon`        |              |                   |
+
+
+Commands | Mappings
+--------|-----------------
+`` ` ``, `G` | `\Gamma`       
+`` ` ``, `D` | `\Delta`        
+`` ` ``, `Q` | `\Theta`       
+`` ` ``, `L` | `\Lambda`       
+`` ` ``, `X` | `\Xi`  
+`` ` ``, `P` | `\Pi`         
+`` ` ``, `S` | `\Sigma`       
+`` ` ``, `F` | `\Phi`        
+`` ` ``, `Y` | `\Psi`       
+`` ` ``, `W` | `\Omega`   
+
+More symbols will be defined in further versions
