@@ -36,15 +36,25 @@ To test whether `latexmk` is well set up, download this [sample](https://raw.git
 
 `"forward_sync_on_success" : true` - forward sync on success complication
 
+### For Windows
+
+If LaTeXSq cannot find SumatraPDF. Put the following into your user "LaTeXSq.sublime-settings" file.
+```
+{
+        "windows": {
+                // path to SumatraPDF
+                "sumatrapdf" : "C:\\\\Program Files\\\\SumatraPDF\\\\SumatraPDF.exe"
+        }
+}
+```
+
 ### For Linux
-It may happen that LaTeXSq fails to find the sublime binary and python binary. Put the following in your user "LaTeXSq.sublime-settings" file.
+It may happen that LaTeXSq fails to find the sublime binary. Put the following into your user "LaTeXSq.sublime-settings" file.
 ```
 {
 	"linux": {
 		// path to sublime
-		"sublime": "subl",
-		// path to python2
-		"python": "python"
+		"sublime": "/usr/local/bin/subl",
 	}
 }
 ```
