@@ -1,7 +1,7 @@
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
-* `C-b` - building the project
+* `C-b` - build the project
 
 * `C-Shift-b` - clean all auxiliary files
 
@@ -12,10 +12,9 @@
 
 ## 2. Project Setup
 
-There are two ways to set up a project.  
+There are two options to set up a project.  
 
 1. Create a Sublime project and edit project
-
 ```
 {
   "folders": [
@@ -33,8 +32,7 @@ There are two ways to set up a project.
   }
 }
 ```
-
- You should change the folder path and the name of the main file.
+You should change the folder path and the name of the main file.
 
 2. Add the following line to each of the sub files
 ```
@@ -56,9 +54,13 @@ The following is activated when `auto_match_enabled` is `true`.
 * The following pairs are auto matched: (), [], {}, &#92;(&#92;), &#92;[&#92;], &#92;{&#92;}, and $$.
 * Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., 'foo' becomes \`foo' and "foo" becomes ``foo''.
 * In Math mode, 
- * two ('s consecutively will become \left(\right)
- * two ['s become \left[\right]
- * two {'s become \left\{\right\}
+ 
+	 Commands | Mappings
+	--------|-----------------
+	`(`, `(`     | `\left(\right)`
+	`[`, `[`     | `\left[\right]`
+	`{`, `{`     | `\left\{\right\}`
+		
 
 _Note: AutoMatch will create fields. The cursor will move to the end of the pair when pressing `tab`._
 
