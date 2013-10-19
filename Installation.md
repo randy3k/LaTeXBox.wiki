@@ -17,7 +17,7 @@ Arguments: "%file":%line
 
 ### For Windows
 You should have [MilTeX](http://miktex.org) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. 
-You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable. This is also a good idea to add your SumatraPDF directory to the PATH variable. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
+You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm). In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
 
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
 ```
