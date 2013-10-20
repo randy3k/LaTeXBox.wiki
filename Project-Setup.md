@@ -1,5 +1,3 @@
-## Project Setup
-
 There are two options to set up a project.  
 
 1. Create a Sublime project and edit project
@@ -22,7 +20,7 @@ There are two options to set up a project.
 ```
 You should change the folder path and the name of the main file.
 
-2. Add the following line to each of the sub files
+2. Or add the following line to each of the sub files
 ```
 %!TEX root = main.tex
 ```
