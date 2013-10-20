@@ -1,4 +1,4 @@
-There are two options to set up a project.  If you don't setup a project, upon building, LaTeXSq will search `.synctex.gz` or `*.pdf` to locate the main latex file.
+There are two options to set up a project.  If a project is not set up, upon building, LaTeXSq will search `*.synctex.gz` or `*.pdf` to locate the main latex file.
 
 1. Create a Sublime project and edit project
 ```
