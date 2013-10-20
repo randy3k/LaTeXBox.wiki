@@ -1,0 +1,28 @@
+## Project Setup
+
+There are two options to set up a project.  
+
+1. Create a Sublime project and edit project
+```
+{
+  "folders": [
+    {
+      "path": ".",
+      "file_exclude_patterns": [
+        "*.pdf", "*.aux", "*.dvi", "*.lis", "*.blg", "*.bbl", "*.toc",
+        "*.idx", "*.ind", "*.ilg", "*.thm", "*.out", "*.fdb_latexmk",
+        "*.fls", "*.synctex.gz", "*.nav", "*.snm"
+        ]
+    }
+  ],
+  "settings": {
+    "TEXroot": "main.tex"
+  }
+}
+```
+You should change the folder path and the name of the main file.
+
+2. Add the following line to each of the sub files
+```
+%!TEX root = main.tex
+```
