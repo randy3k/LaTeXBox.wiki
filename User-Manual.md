@@ -1,7 +1,11 @@
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
-* `C-b` - build the project
+* `C-b` - build the project, `latexmk` does not compile if there are no modifications
+
+* `C-Alt-b` - force build the project
+
+* `C-Shift-b` - clean most auxiliary files, excluding `.synctex.gz`
 
 * `C-Shift-b` - clean all auxiliary files
 
