@@ -1,4 +1,4 @@
-There are two options to set up a project.  If a project is not set up, upon building, LaTeXSq will search `*.synctex.gz` or `*.pdf` to locate the main latex file.
+There are two options to set up a project.  If a project is not set up, upon building, LaTeXSq will search for `*.synctex.gz` or `*.pdf` to locate the main latex file.
 
 1. Create a Sublime project and edit project
 ```
@@ -21,7 +21,7 @@ There are two options to set up a project.  If a project is not set up, upon bui
 You should change the name of the main file.
 If the `sublime-project` file is in another directory, you should also change the folder path.
 
-2. Another option is the [TeXWorks](http://code.google.com/p/texworks/wiki/TipsAndTricks#Defining_a_root_file) way to detect project.
+2. Another option is like [TeXWorks](http://code.google.com/p/texworks/wiki/TipsAndTricks#Defining_a_root_file).
 By adding the following line to each of the sub files
 ```
 %!TEX root = main.tex
