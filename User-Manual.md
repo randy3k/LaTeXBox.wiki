@@ -1,24 +1,24 @@
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
 ### Build and Clean
-* `C-b` - build the project, `latexmk` does not compile if there are no modifications
+* `C+b` - build the project, `latexmk` does not compile if there are no modifications
 
-* `C-Alt-b` - force build the project
+* `C+Alt+b` - force build the project
 
-* `C-Shift-b` - clean most auxiliary files, excluding `.synctex.gz`
+* `C+Shift+b` - clean most auxiliary files, excluding `.synctex.gz`
 
-* `C-Shift-b` - clean all auxiliary files
+* `C+Shift+Alt+b` - clean all auxiliary files
 
 ### View and Sync
-* `C-l,v` - view the PDF file
+* `C+l,v` - view the PDF file
 
-* `C-l,j` or `C-Shift-Click` - forward sync with the PDF file
+* `C+l,j` or `C+Shift+Click` - forward sync with the PDF file
 
 
 
 ## 2. LaTeX Commands
 ### AutoCompletion 
-* `C-l, x` - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
+* `C+l, x` - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
  * \include or \input - provide a list of *.tex files
  * \bibliography - provide a list of *.bib files
  * \ref - search over the whole project for available labels
