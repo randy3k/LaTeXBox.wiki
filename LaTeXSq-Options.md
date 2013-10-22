@@ -3,51 +3,44 @@
 
 `cmd` - the build command for LaTeXSq
 
-```
 	"cmd": [
-	            "latexmk", "-f", "-quiet", "-pdf", "-e",
-	            "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
-	        ]
-```
+	           "latexmk", "-f", "-quiet", "-pdf", "-e",
+	           "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
+	       ]
 
 `cmd_force` - the force build command for LaTeXSq
 
-```
 	"cmd_force": [
 	            "latexmk", "-g", "-f", "-quiet", "-pdf", "-e",
 	            "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
-	        ]
-```
+	            ]
 
 ### For OSX
 If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
 
-```
 	"osx": {
         	// envirnoment path
         	// it is on by default since paths on mac are set by launchctl
         	"path": "/usr/texbin:/usr/local/bin:$PATH"
 	}
-```
+
 
 ### For Windows
 
 If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following into your user "LaTeXSq.sublime-settings" file.
 
-```
 	"windows": {
-        	// envirnoment path
-        	"path": "C:\\\\Perl64\\\\bin;C:\\\\Program Files (x86)\\\\MiKTeX 2.9\\\\miktex\\\\bin\\\\;$PATH"
+    	// envirnoment path
+    	"path": "C:\\\\Perl64\\\\bin;C:\\\\Program Files (x86)\\\\MiKTeX 2.9\\\\miktex\\\\bin\\\\;$PATH"
 
 		// path to SumatraPDF
 		"sumatrapdf" : "C:\\\\Program Files\\\\SumatraPDF\\\\SumatraPDF.exe"
 	}
-```
 
 ### For Linux
 It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put the following into your user "LaTeXSq.sublime-settings" file.
 
-```
+
 	"linux": {
         	// envirnoment path
         	"path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
@@ -55,4 +48,3 @@ It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put th
 		// path to sublime
 		"sublime": "/usr/local/bin/subl",
 	}
-```
