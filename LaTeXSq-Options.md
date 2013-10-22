@@ -28,7 +28,7 @@ If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
         // it is on by default since paths on mac are set by launchctl
         "path": "/usr/texbin:/usr/local/bin:$PATH"
 	}
-```	
+```
 
 ### For Windows
 
