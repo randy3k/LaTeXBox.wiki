@@ -32,29 +32,3 @@ Forward and backward sync will be automatic if the PATH variable is set correctl
 --------
 To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/randy3k/LaTeXSq/wiki/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created, if `latexmk` is working. If not, it means that your LaTeX engine is not properly installed.
 
-##LaTeXSq Options
-
-`"forward_sync_on_success" : true` - forward sync on success complication
-
-### For Windows
-
-If LaTeXSq cannot find SumatraPDF. Put the following into your user "LaTeXSq.sublime-settings" file.
-```
-{
-        "windows": {
-                // path to SumatraPDF
-                "sumatrapdf" : "C:\\\\Program Files\\\\SumatraPDF\\\\SumatraPDF.exe"
-        }
-}
-```
-
-### For Linux
-It may happen that LaTeXSq fails to find the sublime binary. Put the following into your user "LaTeXSq.sublime-settings" file.
-```
-{
-	"linux": {
-		// path to sublime
-		"sublime": "/usr/local/bin/subl",
-	}
-}
-```
