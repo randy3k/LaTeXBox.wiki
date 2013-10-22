@@ -17,7 +17,7 @@
 	            "latexmk", "-g", "-f", "-quiet", "-pdf", "-e",
 	            "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
 	        ]
-```           
+```
 
 ### For OSX
 If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
