@@ -24,9 +24,9 @@ If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
 
 ```
 	"osx": {
-        // envirnoment path
-        // it is on by default since paths on mac are set by launchctl
-        "path": "/usr/texbin:/usr/local/bin:$PATH"
+        	// envirnoment path
+        	// it is on by default since paths on mac are set by launchctl
+        	"path": "/usr/texbin:/usr/local/bin:$PATH"
 	}
 ```
 
@@ -36,11 +36,11 @@ If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following into
 
 ```
 	"windows": {
-        // envirnoment path
-        "path": "C:\\Perl64\\bin;C:\\Program Files (x86)\\MiKTeX 2.9\\miktex\\bin\\;$PATH"
+        	// envirnoment path
+        	"path": "C:\\\\Perl64\\\\bin;C:\\\\Program Files (x86)\\\\MiKTeX 2.9\\\\miktex\\\\bin\\\\;$PATH"
 
 		// path to SumatraPDF
-		"sumatrapdf" : "C:\\Program Files\\SumatraPDF\\SumatraPDF.exe"
+		"sumatrapdf" : "C:\\\\Program Files\\\\SumatraPDF\\\\SumatraPDF.exe"
 	}
 ```
 
@@ -49,8 +49,8 @@ It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put th
 
 ```
 	"linux": {
-        // envirnoment path
-        "path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
+        	// envirnoment path
+        	"path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
 
 		// path to sublime
 		"sublime": "/usr/local/bin/subl",
