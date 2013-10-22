@@ -1,6 +1,6 @@
 ###[Installation](https://github.com/randy3k/LaTeXSq/wiki/Installation)
 
-###[Project Setup](https://github.com/randy3k/LaTeXSq/wiki/LaTeXSq-Options)
+###[LaTeXSq Options](https://github.com/randy3k/LaTeXSq/wiki/LaTeXSq-Options)
 
 ###[Project Setup](https://github.com/randy3k/LaTeXSq/wiki/Project-Setup)
 
