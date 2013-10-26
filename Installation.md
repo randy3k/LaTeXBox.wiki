@@ -18,7 +18,9 @@ Arguments: "%file":%line
 ### For Windows
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. [MikTeX](http://miktex.org) is supported, but TeXlive is recommended.
 
-You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
+You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. 
+
+Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you install the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
 In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
