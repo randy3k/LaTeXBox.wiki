@@ -16,8 +16,11 @@ Arguments: "%file":%line
 ```
 
 ### For Windows
-You should have [MilTeX](http://miktex.org) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. 
-You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm). In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
+You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. [MilTeX](http://miktex.org) is supported, but TeXlive is recommended.
+
+For MilTeX user, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Make sure that the path to the interpreter is in your system environment PATH variable.
+
+To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm). In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
 
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
 ```
@@ -31,4 +34,3 @@ Forward and backward sync will be automatic if the PATH variable is set correctl
 
 --------
 To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/randy3k/LaTeXSq/wiki/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created, if `latexmk` is working. If not, it means that your LaTeX engine is not properly installed.
-
