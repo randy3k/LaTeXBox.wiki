@@ -18,9 +18,9 @@ Arguments: "%file":%line
 ### For Windows
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. [MikTeX](http://miktex.org) is supported, but TeXlive is recommended.
 
-You should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. 
+For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. 
 
-Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you install the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
+Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you setup the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
 In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
@@ -30,7 +30,7 @@ To enable backward sync of SumatraPDF, click Settings > Advanced Options, set In
 or to the path where Sublime Text 3 binary is located.
 
 ### For Linux (Ubuntu)
-You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
+You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. Don't install via Ubuntu Software Center, that one is not updated. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
 Forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
