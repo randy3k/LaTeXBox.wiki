@@ -46,5 +46,5 @@ It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put th
         	"path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
 
 		// path to sublime
-		"sublime": "/usr/local/bin/subl",
+		"sublime": "/usr/bin/subl",
 	}
