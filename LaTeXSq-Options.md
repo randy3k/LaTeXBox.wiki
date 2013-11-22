@@ -1,8 +1,8 @@
 `view_on_success ` - view pdf on success complication
 
-`bring_forward_on_success` - bring the viewer to the front on success complication. disabled when `view_on_success` is false. doesn't work on some platforms
+`bring_forward_on_success` - bring the viewer to the front on success complication. Disabled when `view_on_success` is false. Doesn't work on some platforms
 
-`forward_sync_on_success` - forward sync on success complication. disabled when `view_on_success` is false.
+`forward_sync_on_success` - forward sync on success complication. Disabled when `view_on_success` is false.
 
 `cmd` - the build command for LaTeXSq
 
