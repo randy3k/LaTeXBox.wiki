@@ -31,7 +31,7 @@ To enable backward sync of SumatraPDF, click Settings > Advanced Options, set In
 or to the path where Sublime Text 3 binary is located.
 
 ### For Linux (Ubuntu)
-You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. Don't install via Ubuntu Software Center, that one is not updated. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution.
+You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. Don't install via Ubuntu Software Center, that one is not updated. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution. [Okular](http://okular.kde.org) is also supported.
 Forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
