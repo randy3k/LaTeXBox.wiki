@@ -1,5 +1,8 @@
-`forward_sync_on_success` - forward sync on success complication
+`view_on_success ` - view pdf on success complication
 
+`bring_forward_on_success` - bring the viewer to the front on success complication. disabled when `view_on_success` is false. doesn't work on some platforms
+
+`forward_sync_on_success` - forward sync on success complication. disabled when `view_on_success` is false.
 
 `cmd` - the build command for LaTeXSq
 
@@ -40,11 +43,13 @@ If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in y
 ### For Linux
 It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeXSq.sublime-settings" file.
 
-
 	"linux": {
         	// envirnoment path
-        	"path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
+        	// "path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
 
 		// path to sublime
-		"sublime": "/usr/bin/subl",
-	}
+		// "sublime": "/usr/bin/subl",
+
+		// which viewer to use: evince or okular (default is evince)
+		// "viewer": "okular"
+	},
