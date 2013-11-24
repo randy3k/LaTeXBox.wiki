@@ -30,7 +30,7 @@ If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
 
 ### For Windows
 
-If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeXSq.sublime-settings" file.
+If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeXSQ.sublime-settings" file.
 
 	"windows": {
     	// envirnoment path
@@ -41,7 +41,7 @@ If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in y
 	}
 
 ### For Linux
-It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeXSq.sublime-settings" file.
+It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeXSQ.sublime-settings" file.
 
 	"linux": {
         	// envirnoment path
