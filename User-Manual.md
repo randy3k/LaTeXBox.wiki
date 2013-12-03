@@ -36,7 +36,7 @@ The following is activated when `auto_match_enabled` is `true`.
 	--------|-----------------
 	`(`, `(`     | `\left(\right)`
 	`[`, `[`     | `\left[\right]`
-	`{`, `{`     | `\left\{\right\}`
+	`\`, `{`, `{`     | `\left\{\right\}`
 		
 
 _Note: AutoMatch will create fields. The cursor will move to the end of the pair when pressing `tab`._
