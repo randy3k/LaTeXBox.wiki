@@ -10,3 +10,5 @@ I cannot really think of a good name for this plugin. So I named it LaTeX square
 ###[Project Setup](https://github.com/randy3k/LaTeXSq/wiki/Project-Setup)
 
 ###[User Manual](https://github.com/randy3k/LaTeXSq/wiki/User Manual)
+
+###[BracketHighlighter Settings](https://github.com/randy3k/LaTeXSQ/wiki/BracketHighlighter-settings)
