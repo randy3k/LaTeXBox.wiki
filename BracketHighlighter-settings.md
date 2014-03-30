@@ -37,7 +37,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "scopes": ["meta.definition.math.latex"],
         "language_filter": "whitelist",
         "language_list": ["LaTeXSQ"],
-        "style": "tag",
+        "style": "default",
         "scope_exclude": ["comment"],
         "enabled": true
     },
