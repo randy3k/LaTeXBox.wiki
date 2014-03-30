@@ -11,8 +11,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     ...
     {
         "name": "latexsq_dollar",
-        "open": "((?!=\\\\)\\$)",
-        "close": "((?!=\\\\)\\$)",
+        "open": "((?!\\\\)\\$)",
+        "close": "((?!\\\\)\\$)",
         "style": "default",
         "scopes": ["meta.definition.math.latex"],
         "language_filter": "whitelist",
@@ -53,8 +53,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     },
     {
         "name": "latexsq_square",
-        "open": "(\\\\\\[)",
-        "close": "(\\\\\\])",
+        "open": "((?!\\\\)\\\\\\[)",
+        "close": "((?!\\\\)\\\\\\])",
         "style": "square",
         "scope_exclude": ["comment"],
         "language_filter": "whitelist",
@@ -64,8 +64,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     },
     {
         "name": "latexsq_curly",
-        "open": "(\\\\\\{)",
-        "close": "(\\\\\\})",
+        "open": "((?!\\\\)\\\\\\{)",
+        "close": "((?!\\\\)\\\\\\})",
         "style": "curly",
         "scope_exclude": ["comment"],
         "language_filter": "whitelist",
@@ -75,8 +75,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     },
     {
         "name": "latexsq_round",
-        "open": "(\\\\\\()",
-        "close": "(\\\\\\))",
+        "open": "((?!\\\\)\\\\\\()",
+        "close": "((?!\\\\)\\\\\\))",
         "style": "round",
         "scope_exclude": ["comment"],
         "language_filter": "whitelist",
