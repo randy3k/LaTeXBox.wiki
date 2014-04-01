@@ -33,11 +33,11 @@ If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
 If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeXSQ.sublime-settings" file.
 
 	"windows": {
-    	// envirnoment path
-    	"path": "C:\\\\Perl64\\\\bin;C:\\\\Program Files (x86)\\\\MiKTeX 2.9\\\\miktex\\\\bin\\\\;$PATH"
+        // envirnoment path
+        // "path": "C:\\Program Files\\MiKTeX 2.9\\miktex\\bin\\;$PATH"
 
-		// path to SumatraPDF
-		"sumatrapdf" : "C:\\\\Program Files\\\\SumatraPDF\\\\SumatraPDF.exe"
+        // path to SumatraPDF
+        // "sumatrapdf" : "C:\\Program Files\\SumatraPDF\\SumatraPDF.exe"
 	}
 
 ### For Linux
