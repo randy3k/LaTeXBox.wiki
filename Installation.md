@@ -35,4 +35,4 @@ You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) in
 Forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
-To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/randy3k/LaTeXSq/wiki/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created if `latexmk` is set up probably.
+To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/wiki/randy3k/LaTeXSq/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created if `latexmk` is set up probably.

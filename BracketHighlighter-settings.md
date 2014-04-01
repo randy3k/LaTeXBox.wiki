@@ -1,6 +1,6 @@
 For those who are interested in getting [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter) to work, please put the following to `bh_core.sublime-settings`.
 
-![](https://raw.githubusercontent.com/randy3k/LaTeXSQ/wiki/bh.png)
+![](https://raw.githubusercontent.com/wiki/randy3k/LaTeXSQ/bh.png)
 
 ```
 "scope_brackets": [
