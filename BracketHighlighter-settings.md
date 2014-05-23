@@ -2,7 +2,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
 
 ![](https://raw.githubusercontent.com/wiki/randy3k/LaTeXSQ/bh.png)
 
-```
+```json
 "scope_brackets": [
     // default settings
     ...
@@ -15,8 +15,6 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "close": "((?<!\\\\)\\$)",
         "style": "default",
         "scopes": ["meta.definition.math.latex"],
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],
         "sub_bracket_search": "true",
         "enabled": true
     }
@@ -35,20 +33,18 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\[a-zA-Z]+))",
         "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\[a-zA-Z]+))",
         "scopes": ["meta.definition.math.latex"],
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],
         "style": "default",
         "scope_exclude": ["comment"],
+        "find_in_sub_search": "true",
         "enabled": true
     },
     {
         "name": "latexsq_begin_end",
         "open": "(\\\\begin\\{\\s*(?:\\w*)\\*?\\s*\\})",
         "close": "(\\\\end\\{\\s*(?:\\w*)\\*?\\s*\\})",
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],
         "style": "default",
         "scope_exclude": ["comment"],
+        "find_in_sub_search": "true",
         "enabled": true
     },
     {
@@ -57,9 +53,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "close": "((?<!\\\\)\\\\\\])",
         "style": "square",
         "scope_exclude": ["comment"],
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],            
         "ignore_string_escape": true,
+        "find_in_sub_search": "true",
         "enabled": true
     },
     {
@@ -68,9 +63,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "close": "((?<!\\\\)\\\\\\})",
         "style": "curly",
         "scope_exclude": ["comment"],
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],            
         "ignore_string_escape": true,
+        "find_in_sub_search": "true",
         "enabled": true
     },
     {
@@ -79,10 +73,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "close": "((?<!\\\\)\\\\\\))",
         "style": "round",
         "scope_exclude": ["comment"],
-        "language_filter": "whitelist",
-        "language_list": ["LaTeXSQ"],            
         "ignore_string_escape": true,
+        "find_in_sub_search": "true",
         "enabled": true
-    }          
+    }         
 ]
 ```
