@@ -4,14 +4,14 @@
 
 `forward_sync_on_success` - forward sync on success complication. Disabled when `view_on_success` is false.
 
-`cmd` - the build command for LaTeXSq
+`cmd` - the build command for LaTeX-Plus
 
 	"cmd": [
 	           "latexmk", "-f", "-quiet", "-pdf", "-e",
 	           "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
 	       ]
 
-`cmd_force` - the force build command for LaTeXSq
+`cmd_force` - the force build command for LaTeX-Plus
 
 	"cmd_force": [
 	            "latexmk", "-g", "-f", "-quiet", "-pdf", "-e",
@@ -19,7 +19,7 @@
 	            ]
 
 ### For OSX
-If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
+If LaTeX-Plus fails to find `latexmk`, please manually edit the path variable.
 
 	"osx": {
         	// envirnoment path
@@ -30,7 +30,7 @@ If LaTeXSq fails to find `latexmk`, please manually edit the path variable.
 
 ### For Windows
 
-If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeXSQ.sublime-settings" file.
+If LaTeX-Plus cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeX-Plus.sublime-settings" file.
 
 	"windows": {
         // envirnoment path
@@ -41,7 +41,7 @@ If LaTeXSq cannot find `latexmk` or `SumatraPDF`. Please edit the following in y
 	}
 
 ### For Linux
-It may happen that LaTeXSq fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeXSQ.sublime-settings" file.
+It may happen that LaTeX-Plus fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeX-Plus.sublime-settings" file.
 
 	"linux": {
         	// envirnoment path

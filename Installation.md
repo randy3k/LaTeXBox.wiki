@@ -1,11 +1,11 @@
-LaTeXSq can be installed via [Package Control](https://sublime.wbond.net/installation).
+LaTeX-Plus can be installed via [Package Control](https://sublime.wbond.net/installation).
 It is a self contained package, you can disable the default LaTeX package to avoid conflicts.
 
 __________
 
 ## LaTeX configuration
 
-LaTeXSq relies on `latexmk`, which is an automatic LaTeX complication engine. It comes with TeXLive, MacTeX and MikTeX. Depends on different operation system, you should install a correct version of LaTeX distribution and a relevant PDF viewer.
+LaTeX-Plus relies on `latexmk`, which is an automatic LaTeX complication engine. It comes with TeXLive, MacTeX and MikTeX. Depends on different operation system, you should install a correct version of LaTeX distribution and a relevant PDF viewer.
 
 ### For OSX
 You should have [MacTex](http://tug.org/mactex/) and [Skim](http://sourceforge.net/projects/skim-app/) installed. 
@@ -23,7 +23,7 @@ For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www
 
 Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you setup the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
-In most situations, LaTeXSq should be able to find SumatraPDF via Windows Registry.
+In most situations, LaTeX-Plus should be able to find SumatraPDF via Windows Registry.
 To enable backward sync of SumatraPDF, click Settings > Advanced Options, set InverseSearchCmdLine to
 ```
 "C:\Program Files\Sublime Text 3\sublime_text.exe" "%f:%l"
@@ -35,4 +35,4 @@ You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) in
 Forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
-To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/wiki/randy3k/LaTeXSq/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created if `latexmk` is set up probably.
+To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/wiki/randy3k/LaTeX-Plus/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created if `latexmk` is set up probably.

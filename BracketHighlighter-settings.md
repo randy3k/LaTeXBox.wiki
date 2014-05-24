@@ -1,6 +1,6 @@
 For those who are interested in getting [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter) to work, please put the following to `bh_core.sublime-settings`.
 
-![](https://raw.githubusercontent.com/wiki/randy3k/LaTeXSQ/bh.png)
+![](https://raw.githubusercontent.com/wiki/randy3k/LaTeX-Plus/bh.png)
 
 ```json
 "scope_brackets": [
@@ -10,7 +10,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     ...
     ...
     {
-        "name": "latexsq_dollar",
+        "name": "latex_plus_dollar",
         "open": "((?<!\\\\)\\$)",
         "close": "((?<!\\\\)\\$)",
         "style": "default",
@@ -27,9 +27,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     ...
     ...
     ...
-    // latexsq
+    // latex_plus
     {
-        "name": "latexsq_left_right",
+        "name": "latex_plus_left_right",
         "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\[a-zA-Z]+))",
         "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\[a-zA-Z]+))",
         "scopes": ["meta.definition.math.latex"],
@@ -39,7 +39,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "enabled": true
     },
     {
-        "name": "latexsq_begin_end",
+        "name": "latex_plus_begin_end",
         "open": "(\\\\begin\\{\\s*(?:\\w*)\\*?\\s*\\})",
         "close": "(\\\\end\\{\\s*(?:\\w*)\\*?\\s*\\})",
         "style": "default",
@@ -48,7 +48,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "enabled": true
     },
     {
-        "name": "latexsq_square",
+        "name": "latex_plus_square",
         "open": "((?<!\\\\)\\\\\\[)",
         "close": "((?<!\\\\)\\\\\\])",
         "style": "square",
@@ -58,7 +58,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "enabled": true
     },
     {
-        "name": "latexsq_curly",
+        "name": "latex_plus_curly",
         "open": "((?<!\\\\)\\\\\\{)",
         "close": "((?<!\\\\)\\\\\\})",
         "style": "curly",
@@ -68,7 +68,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "enabled": true
     },
     {
-        "name": "latexsq_round",
+        "name": "latex_plus_round",
         "open": "((?<!\\\\)\\\\\\()",
         "close": "((?<!\\\\)\\\\\\))",
         "style": "round",
