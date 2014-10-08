@@ -1,4 +1,4 @@
-There are two options to set up a project.  If a project is not set up, upon building, LaTeX-Plus will search for `*.synctex.gz` or `*.pdf` to locate the main latex file.
+There are two options to set up a project.  
 
 1. Create a Sublime project and edit project
 
@@ -25,3 +25,7 @@ By adding the following line to each of the sub files
 
 
 		%!TEX root = main.tex
+
+
+
+If a project is not set up, upon building, LaTeX-Plus will search for `*.synctex.gz` or `*.pdf` to locate the main latex file.
