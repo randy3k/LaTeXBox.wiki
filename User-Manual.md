@@ -22,7 +22,7 @@ Table of contents
 
 ### Choose Build System
 
-* LaTeX-Plus provides way to define and choose the building command. One can define different build systems in the settings file and choose it via the Command Palette "LaTeX-Plus: Choose Build System".
+* LaTeX-Plus provides way to define and choose the building command. One can define different build systems in the settings file and choose among them via the Command Palette "LaTeX-Plus: Choose Build System".
 
 ## 2. LaTeX Commands
 ### AutoCompletion 
