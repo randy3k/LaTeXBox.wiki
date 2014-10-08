@@ -4,6 +4,8 @@ Table of contents
 
 ## 1. Basics
 `C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
+
+
 ### Build and Clean
 * `C+b` - build the project, `latexmk` does not compile if there are no modifications
 
@@ -18,7 +20,9 @@ Table of contents
 
 * `C+l,j` or `C+Shift+Click` - forward sync with the PDF file
 
+### Choose Build System
 
+* LaTeX-Plus provides way to define and choose the building command. One can define different build systems in the settings file and choose it via the Command Palette "LaTeX-Plus: Choose Build System".
 
 ## 2. LaTeX Commands
 ### AutoCompletion 

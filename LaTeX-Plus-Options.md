@@ -18,6 +18,19 @@
 	            "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
 	            ]
 
+`cmd_variants` - define other build systems
+
+    "cmd_variants": {
+        "Default" : [
+                "latexmk", "-f", "-quiet", "-pdf", "-e",
+                "$pdflatex='pdflatex -synctex=1 --shell-escape  %O %S'"
+        ],
+         "LaTeX-PS-PDF" : [
+                "latexmk", "-e","$dvipdf = 'dvipdfmx %O -o %D %S'", "-e",
+                "$latex = 'latex %O -interaction=nonstopmode -synctex=1 %S'","-f", "-pdfdvi"
+         ]
+    },
+
 ### For OSX
 If LaTeX-Plus fails to find `latexmk`, please manually edit the path variable.
 
