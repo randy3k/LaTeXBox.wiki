@@ -19,7 +19,7 @@ Arguments: "%file":%line
 ### For Windows
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. [MikTeX](http://miktex.org) is supported, but TeXlive is recommended.
 
-For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. 
+For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Also, make sure you have install `latexmk` via the Package manager of MikTex.
 
 Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you setup the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
