@@ -83,6 +83,6 @@ It may happen that LaTeX-Plus fails to find `latexmk` or the sublime binary. Put
 		// path to sublime
 		// "sublime": "/usr/bin/subl",
 
-		// which viewer to use: evince or okular (default is evince)
-		// "viewer": "okular"
+                // which viewer to use: evince, okular or zathura (default is evince)
+                // "viewer": "evince"
 	},
