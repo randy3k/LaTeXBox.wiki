@@ -77,12 +77,12 @@ If LaTeX-Plus cannot find `latexmk` or `SumatraPDF`. Please edit the following i
 It may happen that LaTeX-Plus fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeX-Plus.sublime-settings" file.
 
 	"linux": {
-        	// envirnoment path
-        	// "path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
+        // envirnoment path
+        // "path": "/usr/local/texlive/2013/bin/x86_64-linux:$PATH"
 
-		// path to sublime
-		// "sublime": "/usr/bin/subl",
+        // path to sublime
+        // "sublime": "/usr/bin/subl",
 
-                // which viewer to use: evince, okular or zathura (default is evince)
-                // "viewer": "evince"
+        // which viewer to use: evince, okular or zathura (default is evince)
+        // "viewer": "evince"
 	},
