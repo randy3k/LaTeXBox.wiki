@@ -1,5 +1,4 @@
 LaTeX-Plus can be installed via [Package Control](https://sublime.wbond.net/installation).
-It is a self contained package, you can disable the default LaTeX package to avoid conflicts.
 
 __________
 
