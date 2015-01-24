@@ -70,7 +70,7 @@ Commands | Mappings
 `` ` ``, `6`  | `\partial`
 `` ` ``, `8`  | `\infity`
 
-###Greak letters
+###Greek letters
 
 Commands     | Mappings          | Commands     | Mappings          | Commands     | Mappings          |
 --------     | ----------------- | --------     | ----------------- | --------     | ----------------- |
