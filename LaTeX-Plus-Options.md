@@ -11,13 +11,6 @@
             "$pdflatex='pdflatex -synctex=1 --shell-escape %O %S'"
     ],
 
-`cmd_force` - the force build command for LaTeX-Plus
-
-    "cmd_force": [
-            "latexmk", "-g", "-quiet", "-pdf", "-e",
-            "$pdflatex='pdflatex -synctex=1 --shell-escape %O %S'"
-    ],
-
 `cmd_variants` - define other build systems
 
     "cmd_variants": {
