@@ -9,11 +9,11 @@ Table of contents
 ### Build and Clean
 * `C+b` - build the project, `latexmk` does not compile if there are no modifications
 
-* `C+Alt+b` - force build the project
+* `C+Shirt+b` to choose from - force build the project
 
-* `C+Shift+b` - clean most auxiliary files, excluding `.synctex.gz`
+* `C+Shirt+b`to choose from - clean most auxiliary files, excluding `.synctex.gz`
 
-* `C+Shift+Alt+b` - clean all auxiliary files
+* `C+Shift+b` to choose from - clean all auxiliary files (also look into subfolders).
 
 ### View and Sync
 * `C+l,v` - view the PDF file
