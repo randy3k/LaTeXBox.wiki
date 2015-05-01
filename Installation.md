@@ -18,7 +18,7 @@ Arguments: "%file":%line
 ### For Windows
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) and [SumatraPDF](http://blog.kowalczyk.info/software/sumatrapdf/free-pdf-reader.html) installed. [MikTeX](http://miktex.org) is supported, but TeXlive is recommended.
 
-For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Also, make sure you have install `latexmk` via the Package manager of MikTex.
+For MikTex, you should also have a Perl interpreter, eg, [ActivePerl](http://www.activestate.com/activeperl/downloads) installed. Also, make sure you have installed `latexmk` via the Package manager of MikTex.
 
 Make sure that the paths to `latxmk` and the Perl interpreter are in your system environment PATH variable. They should be there in default if you setup the softwares properly. To set the PATH variable, [see](http://www.computerhope.com/issues/ch000549.htm).
 
@@ -32,7 +32,7 @@ or to the path where Sublime Text 3 binary is located.
 ### For Linux (Ubuntu)
 You should have [TeXLive](http://www.tug.org/texlive/acquire-netinstall.html) installed. Don't install via Ubuntu Software Center, that one is not updated. Checkout [this](https://github.com/scottkosty/install-tl-ubuntu) installation script. The document viewer [Evince](https://projects.gnome.org/evince/) should come together with your Ubuntu distribution. [Okular](http://okular.kde.org) and [zathura ](http://pwmt.org/projects/zathura/) are also supported.
 
-Forward and backward sync will be automatic if the PATH variable is set correctly.
+Evince forward and backward sync will be automatic if the PATH variable is set correctly.
 
 --------
 To test whether `latexmk` is well set up, download this [sample](https://raw.github.com/wiki/randy3k/LaTeX-Plus/sample.tex), open terminal and navigate to where the file is downloaded and run `latexmk -pdf sample`. A pdf file will be created if `latexmk` is set up probably.
