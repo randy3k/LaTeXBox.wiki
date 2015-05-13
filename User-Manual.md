@@ -3,22 +3,22 @@ Table of contents
 
 
 ## 1. Basics
-`C` Stands for `Command` for OSX and `Ctrl` for Windows and Linux.
+<kbd>C</kbd> Stands for <kbd>Command</kbd> for OSX and <kbd>Ctrl</kbd> for Windows and Linux.
 
 
 ### Build and Clean
-* `C+b` - build the project, `latexmk` does not compile if there are no modifications
+* <kbd>C</kbd>+<kbd>b</kbd> - build the project, `latexmk` does not compile if there are no modifications
 
-* `C+Shirt+b` to choose - force build the project
+* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>b</kbd> to choose - force build the project
 
-* `C+Shirt+p` and choose `LaTeX-Plus: Clean auxiliary file` - clean most auxiliary files, excluding `.synctex.gz`
+* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeX-Plus: Clean auxiliary file` - clean most auxiliary files, excluding `.synctex.gz`
 
-* `C+Shift+p` and choose `LaTeX-Plus: Clean auxiliary file (force)` - clean all auxiliary files (also look into subfolders).
+* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeX-Plus: Clean auxiliary file (force)` - clean all auxiliary files (also look into subfolders).
 
 ### View and Sync
-* `C+l,v` - view the PDF file
+* <kbd>C</kbd>+<kbd>l</kbd>,<kbd>v</kbd> - view the PDF file
 
-* `C+l,j` or `C+Shift+Click` - forward sync with the PDF file
+* <kbd>C</kbd>+<kbd>l</kbd>,<kbd>j</kbd> or <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>Click</kbd>  - forward sync with the PDF file
 
 ### Choose Build System
 
@@ -26,7 +26,7 @@ Table of contents
 
 ## 2. LaTeX Commands
 ### AutoCompletion 
-* `C+l, x` - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
+* <kbd>C</kbd>+<kbd>l</kbd>,<kbd>x</kbd> - the command will suggest you list of values to be inserted, depends on the preceding LaTeX command. Curly braces will be suitably added if necessary.
  * \include or \input - provide a list of *.tex files
  * \bibliography - provide a list of *.bib files
  * \ref - search over the whole project for available labels
@@ -40,11 +40,11 @@ The following is activated when `auto_match_enabled` is `true`.
 * Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., 'foo' becomes \`foo' and "foo" becomes ``foo''.
 * In Math mode, 
  
-	 Commands | Mappings
+	 Keys | Mappings
 	--------|-----------------
-	`(`, `(`     | `\left(\right)`
-	`[`, `[`     | `\left[\right]`
-	`\`, `{`, `{`     | `\left\{\right\}`
+	<kbd>(</kbd>,<kbd>(</kbd>     | `\left(\right)`
+	<kbd>[</kbd>,<kbd>[</kbd>      | `\left[\right]`
+	<kbd>{</kbd>,<kbd>{</kbd>,<kbd>{</kbd>      | `\left\{\right\}`
 		
 
 _Note: AutoMatch will create fields. The cursor will move to the end of the pair when pressing `tab`._
@@ -59,43 +59,43 @@ _Note: Math Commands will create fields. The cursor will move to next field when
 
 ###Math Symbols
 
-Commands | Mappings
---------|-----------------
-`_`, `_`      | `_{}`
-`^`, `^`      | `^{}`
-`.`, `.`, `.` | `\ldots`
-`` ` ``, `/`  | `\frac{}{}`
-`` ` ``, `0`  | `\varnothing`
-`` ` ``, `2`  | `\sqrt{}`
-`` ` ``, `6`  | `\partial`
-`` ` ``, `8`  | `\infity`
+Keys                               | Mappings
+--------                               | -----------------
+<kbd>_</kbd>,<kbd>_</kbd>              | `_{}`
+<kbd>^</kbd>,<kbd>^</kbd>              | `^{}`
+<kbd>.</kbd>,<kbd>.</kbd>,<kbd>.</kbd> | `\ldots`
+<kbd>\`</kbd>, <kbd>/</kbd>            | `\frac{}{}`
+<kbd>\`</kbd>, <kbd>0</kbd>            | `\varnothing`
+<kbd>\`</kbd>, <kbd>2</kbd>            | `\sqrt{}`
+<kbd>\`</kbd>, <kbd>6</kbd>            | `\partial`
+<kbd>\`</kbd>, <kbd>8</kbd>            | `\infity`
 
 ###Greek letters
 
-Commands     | Mappings          | Commands     | Mappings          | Commands     | Mappings          |
---------     | ----------------- | --------     | ----------------- | --------     | ----------------- |
-`` ` ``, `a` | `\alpha`          | `` ` ``, `i` | `\iota`           | `` ` ``, `s` | `\sigma`          |
-`` ` ``, `b` | `\beta`           | `` ` ``, `k` | `\kappa`          | `` ` ``, `t` | `\tau`            |
-`` ` ``, `g` | `\gamma`          | `` ` ``, `l` | `\lambda`         | `` ` ``, `u` | `\upsilon`        |
-`` ` ``, `d` | `\delta`          | `` ` ``, `m` | `\mu`             | `` ` ``, `f` | `\varphi`         |
-`` ` ``, `e` | `\varepsilon`     | `` ` ``, `n` | `\nu`             | `` ` ``, `c` | `\chi`            |
-`` ` ``, `z` | `\zeta`           | `` ` ``, `x` | `\xi`             | `` ` ``, `y` | `\psi`            |
-`` ` ``, `h` | `\eta`            | `` ` ``, `p` | `\pi`             | `` ` ``, `w` | `\omega`          |
-`` ` ``, `q` | `\theta`          | `` ` ``, `r` | `\rho`            |              |                   |       
+Keys                    | Mappings          | Keys                    | Mappings          | Keys                    | Mappings          |
+--------                    | ----------------- | --------                    | ----------------- | --------                    | ----------------- |
+<kbd>\`</kbd>, <kbd>a</kbd> | `\alpha`          | <kbd>\`</kbd>, <kbd>i</kbd> | `\iota`           | <kbd>\`</kbd>, <kbd>s</kbd> | `\sigma`          |
+<kbd>\`</kbd>, <kbd>b</kbd> | `\beta`           | <kbd>\`</kbd>, <kbd>k</kbd> | `\kappa`          | <kbd>\`</kbd>, <kbd>t</kbd> | `\tau`            |
+<kbd>\`</kbd>, <kbd>g</kbd> | `\gamma`          | <kbd>\`</kbd>, <kbd>l</kbd> | `\lambda`         | <kbd>\`</kbd>, <kbd>u</kbd> | `\upsilon`        |
+<kbd>\`</kbd>, <kbd>d</kbd> | `\delta`          | <kbd>\`</kbd>, <kbd>m</kbd> | `\mu`             | <kbd>\`</kbd>, <kbd>f</kbd> | `\varphi`         |
+<kbd>\`</kbd>, <kbd>e</kbd> | `\varepsilon`     | <kbd>\`</kbd>, <kbd>n</kbd> | `\nu`             | <kbd>\`</kbd>, <kbd>c</kbd> | `\chi`            |
+<kbd>\`</kbd>, <kbd>z</kbd> | `\zeta`           | <kbd>\`</kbd>, <kbd>x</kbd> | `\xi`             | <kbd>\`</kbd>, <kbd>y</kbd> | `\psi`            |
+<kbd>\`</kbd>, <kbd>h</kbd> | `\eta`            | <kbd>\`</kbd>, <kbd>p</kbd> | `\pi`             | <kbd>\`</kbd>, <kbd>w</kbd> | `\omega`          |
+<kbd>\`</kbd>, <kbd>q</kbd> | `\theta`          | <kbd>\`</kbd>, <kbd>r</kbd> | `\rho`            |                             |                   |
 
 
-Commands | Mappings
---------|-----------------
-`` ` ``, `G` | `\Gamma`       
-`` ` ``, `D` | `\Delta`        
-`` ` ``, `Q` | `\Theta`       
-`` ` ``, `L` | `\Lambda`       
-`` ` ``, `X` | `\Xi`  
-`` ` ``, `P` | `\Pi`         
-`` ` ``, `S` | `\Sigma`       
-`` ` ``, `Y` | `\Upsilon` 
-`` ` ``, `F` | `\Phi`        
-`` ` ``, `Y` | `\Psi`       
-`` ` ``, `W` | `\Omega`   
+Keys         | Mappings
+--------                    | -----------------
+<kbd>\`</kbd>, <kbd>G</kbd> | `\Gamma`
+<kbd>\`</kbd>, <kbd>D</kbd> | `\Delta`
+<kbd>\`</kbd>, <kbd>Q</kbd> | `\Theta`
+<kbd>\`</kbd>, <kbd>L</kbd> | `\Lambda`
+<kbd>\`</kbd>, <kbd>X</kbd> | `\Xi`
+<kbd>\`</kbd>, <kbd>P</kbd> | `\Pi`
+<kbd>\`</kbd>, <kbd>S</kbd> | `\Sigma`
+<kbd>\`</kbd>, <kbd>Y</kbd> | `\Upsilon`
+<kbd>\`</kbd>, <kbd>F</kbd> | `\Phi`
+<kbd>\`</kbd>, <kbd>Y</kbd> | `\Psi`
+<kbd>\`</kbd>, <kbd>W</kbd> | `\Omega`
 
 More symbols will be defined in further versions
