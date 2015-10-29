@@ -40,11 +40,13 @@ The following is activated when `auto_match_enabled` is `true`.
 * Single and double quotation marks are replaced by the LaTeX quotation pairs, e.g., 'foo' becomes \`foo' and "foo" becomes ``foo''.
 * In Math mode, 
  
-	 Keys | Mappings
-	--------|-----------------
-	<kbd>(</kbd>,<kbd>(</kbd>     | `\left(\right)`
-	<kbd>[</kbd>,<kbd>[</kbd>      | `\left[\right]`
-	<kbd>{</kbd>,<kbd>{</kbd>,<kbd>{</kbd>      | `\left\{\right\}`
+Keys                                   | Mappings
+--------                               | -----------------
+<kbd>(</kbd>,<kbd>(</kbd>              | `\left(\right)`
+<kbd>[</kbd>,<kbd>[</kbd>              | `\left[\right]`
+<kbd>{</kbd>,<kbd>{</kbd>,<kbd>{</kbd> | `\left\{\right\}`
+<kbd>&#92;</kbd>,<kbd>&lt;</kbd>              | `\langle\rangle`
+<kbd>&#92;</kbd>,<kbd>&lt;</kbd>,<kbd>&lt;</kbd> | `\left\langle\right\rangle`
 		
 
 _Note: AutoMatch will create fields. The cursor will move to the end of the pair when pressing `tab`._
@@ -59,7 +61,7 @@ _Note: Math Commands will create fields. The cursor will move to next field when
 
 ###Math Symbols
 
-Keys                               | Mappings
+Keys                                   | Mappings
 --------                               | -----------------
 <kbd>_</kbd>,<kbd>_</kbd>              | `_{}`
 <kbd>^</kbd>,<kbd>^</kbd>              | `^{}`
@@ -69,6 +71,8 @@ Keys                               | Mappings
 <kbd>\`</kbd>, <kbd>2</kbd>            | `\sqrt{}`
 <kbd>\`</kbd>, <kbd>6</kbd>            | `\partial`
 <kbd>\`</kbd>, <kbd>8</kbd>            | `\infity`
+<kbd>&lt;</kbd>, <kbd>&lt;</kbd>               | `\ll`
+<kbd>&gt;</kbd>, <kbd>&gt;</kbd>             | `\gg`
 
 ###Greek letters
 
