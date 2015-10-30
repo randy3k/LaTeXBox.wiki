@@ -45,8 +45,8 @@ Keys                                   | Mappings
 <kbd>(</kbd>,<kbd>(</kbd>              | `\left(\right)`
 <kbd>[</kbd>,<kbd>[</kbd>              | `\left[\right]`
 <kbd>{</kbd>,<kbd>{</kbd>,<kbd>{</kbd> | `\left\{\right\}`
-<kbd>&#92;</kbd>,<kbd>|</kbd>              | `\|\|`
-<kbd>&#92;</kbd>,<kbd>|</kbd>,<kbd>|</kbd> | `\left\|\right\|`
+<kbd>&#92;</kbd>,<kbd>&#124;</kbd>              | `\|\|`
+<kbd>&#92;</kbd>,<kbd>&#124;</kbd>,<kbd>&#124;</kbd> | `\left\|\right\|`
 <kbd>&#92;</kbd>,<kbd>&lt;</kbd>              | `\langle\rangle`
 <kbd>&#92;</kbd>,<kbd>&lt;</kbd>,<kbd>&lt;</kbd> | `\left\langle\right\rangle`
 		
@@ -65,7 +65,7 @@ _Note: Math Commands will create fields. The cursor will move to next field when
 
 Keys                                   | Mappings
 --------                               | -----------------
-<kbd>_</kbd>,<kbd>_</kbd>              | `_{}`
+<kbd>_ </kbd>,<kbd>_</kbd>              | `_{}`
 <kbd>^</kbd>,<kbd>^</kbd>              | `^{}`
 <kbd>.</kbd>,<kbd>.</kbd>,<kbd>.</kbd> | `\ldots`
 <kbd>\`</kbd>, <kbd>/</kbd>            | `\frac{}{}`
