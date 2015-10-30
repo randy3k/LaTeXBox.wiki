@@ -45,6 +45,8 @@ Keys                                   | Mappings
 <kbd>(</kbd>,<kbd>(</kbd>              | `\left(\right)`
 <kbd>[</kbd>,<kbd>[</kbd>              | `\left[\right]`
 <kbd>{</kbd>,<kbd>{</kbd>,<kbd>{</kbd> | `\left\{\right\}`
+<kbd>&#92;</kbd>,<kbd>|</kbd>              | `\|\|`
+<kbd>&#92;</kbd>,<kbd>|</kbd>,<kbd>|</kbd> | `\left\|\right\|`
 <kbd>&#92;</kbd>,<kbd>&lt;</kbd>              | `\langle\rangle`
 <kbd>&#92;</kbd>,<kbd>&lt;</kbd>,<kbd>&lt;</kbd> | `\left\langle\right\rangle`
 		
