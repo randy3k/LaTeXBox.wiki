@@ -10,7 +10,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "open": "((?<!\\\\)\\$)",
         "close": "((?<!\\\\)\\$)",
         "style": "default",
-        "scopes": ["meta.function.math.latex"],
+        "scopes": ["meta.function.environment.math.latex"],
         "sub_bracket_search": "true",
         "enabled": true
     }
@@ -22,7 +22,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_left_right",
         "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
         "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
-        "scopes": ["meta.function.math.latex"],
+        "scopes": ["meta.function.environment.math.latex"],
         "style": "default",
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
@@ -32,7 +32,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_langle_rangle",
         "open": "(\\\\langle)",
         "close": "(\\\\rangle)",
-        "scopes": ["meta.function.math.latex"],
+        "scopes": ["meta.function.environment.math.latex"],
         "style": "default",
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
@@ -79,6 +79,4 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
     }
 ]
 }
-
-
 ```
