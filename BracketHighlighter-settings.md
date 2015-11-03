@@ -18,20 +18,20 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
 
     "user_brackets": [
     {
-        "name": "latex_plus_left_right",
-        "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
-        "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
+        "name": "latex_plus_langle_rangle",
+        "open": "(\\\\langle)",
+        "close": "(\\\\rangle)",
+        "style": "default",
         "language_filter": "whitelist",
         "language_list": ["LaTeX+"],
-        "style": "default",
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
         "enabled": true
     },
     {
-        "name": "latex_plus_langle_rangle",
-        "open": "(\\\\langle)",
-        "close": "(\\\\rangle)",
+        "name": "latex_plus_left_right",
+        "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
+        "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
         "style": "default",
         "language_filter": "whitelist",
         "language_list": ["LaTeX+"],
@@ -58,7 +58,6 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "language_filter": "whitelist",
         "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
-        "ignore_string_escape": true,
         "find_in_sub_search": "true",
         "enabled": true
     },
@@ -70,7 +69,6 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "language_filter": "whitelist",
         "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
-        "ignore_string_escape": true,
         "find_in_sub_search": "true",
         "enabled": true
     },
@@ -82,11 +80,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "language_filter": "whitelist",
         "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
-        "ignore_string_escape": true,
         "find_in_sub_search": "true",
         "enabled": true
     }
     ]
 }
-
 ```
