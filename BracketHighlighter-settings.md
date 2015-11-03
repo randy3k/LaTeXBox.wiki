@@ -14,7 +14,6 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "sub_bracket_search": "true",
         "enabled": true
     }
-
 ],
 
 "user_brackets": [
@@ -22,7 +21,8 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_left_right",
         "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
         "close": "(\\\\right(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
-        "scopes": ["text.tex.latex meta.function.environment.math.latex"],
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "style": "default",
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
@@ -32,8 +32,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_langle_rangle",
         "open": "(\\\\langle)",
         "close": "(\\\\rangle)",
-        "scopes": ["text.tex.latex meta.function.environment.math.latex"],
         "style": "default",
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
         "enabled": true
@@ -42,8 +43,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_begin_end",
         "open": "(\\\\begin\\{\\s*(?:\\w*)\\*?\\s*\\})",
         "close": "(\\\\end\\{\\s*(?:\\w*)\\*?\\s*\\})",
-        "scopes": ["text.tex.latex"],
         "style": "default",
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
         "find_in_sub_search": "true",
         "enabled": true
@@ -52,8 +54,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_square",
         "open": "((?<!\\\\)\\\\\\[)",
         "close": "((?<!\\\\)\\\\\\])",
-        "scopes": ["text.tex.latex"],
         "style": "square",
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
         "ignore_string_escape": true,
         "find_in_sub_search": "true",
@@ -63,8 +66,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_curly",
         "open": "((?<!\\\\)\\\\\\{)",
         "close": "((?<!\\\\)\\\\\\})",
-        "scopes": ["text.tex.latex"],
         "style": "curly",
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
         "ignore_string_escape": true,
         "find_in_sub_search": "true",
@@ -74,8 +78,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "name": "latex_plus_round",
         "open": "((?<!\\\\)\\\\\\()",
         "close": "((?<!\\\\)\\\\\\))",
-        "scopes": ["text.tex.latex"],
         "style": "round",
+        "language_filter": "whitelist",
+        "language_list": ["LaTeX+"],
         "scope_exclude": ["comment"],
         "ignore_string_escape": true,
         "find_in_sub_search": "true",
