@@ -14,9 +14,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "sub_bracket_search": "true",
         "enabled": true
     }
-],
+    ],
 
-"user_brackets": [
+    "user_brackets": [
     {
         "name": "latex_plus_left_right",
         "open": "(\\\\left(?:[()\\[\\]|]|\\\\[{}|]|\\\\[a-zA-Z]+))",
@@ -86,6 +86,7 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
         "find_in_sub_search": "true",
         "enabled": true
     }
-]
+    ]
 }
+
 ```
