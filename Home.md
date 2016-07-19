@@ -1,45 +1,59 @@
-LaTeX-Plus
-=================
+LaTeXBox
+=====
 
-LaTeX-Plus is a multi-platform LaTeX plugin for Sublime Text 3. It works on OSX, Windows and Linux (Ubuntu).
-LaTeX-Plus aims to be lightweight, extensible but self contained. If you are looking for a full feature plugin, see, for example [LaTeXing](http://latexing.com) or [LaTeXTools](https://github.com/SublimeText/LaTeXTools).
-These two plugins are great. A lot of ideas are actually inspired by these two plugins. Unfortunately, LaTeXing is not open source and the development of LaTeXTools has been slowed down lately.
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=Randy%2ecs%2elai%40gmail%2ecom&amp;lc=US&amp;item_name=Package&amp;currency_code=USD&amp;bn=PP%2dDonationsBF%3apaypal%2ddonate%2dyellow%2esvg%3aNonHosted" title="Donate to this project using Paypal"><img src="https://img.shields.io/badge/paypal-donate-blue.svg" /></a>
+<a href="https://gratipay.com/~randy3k/" title="Donate to this project using Gratipay"><img src="https://img.shields.io/badge/gratipay-donate-yellow.svg" /></a>
 
-If you like it, you could send me some tips via [paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=YAPVT8VB6RR9C&lc=US&item_name=tips&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) or [gratipay](https://gratipay.com/~randy3k/).
+
+
+LaTeXBox is a multi-platform LaTeX package for [Sublime Text 3](https://www.sublimetext.com/3). 
+It works on OSX, Windows and Linux. LaTeXBox aims to be lightweight, extensible but self contained. If
+you are looking for a full feature package, see, for example
+[LaTeXing](http://latexing.com) or
+[LaTeXTools](https://github.com/SublimeText/LaTeXTools). A lot of ideas are
+actually inspired by these two packages. So why this package? If you want to
+ customize or be able to hack packages, this package would be
+your choice as LaTeXing is not open source and LaTeXTools is too bulky.
+
 
 ### Features
 * OSX, Windows and Linux support
 * Automatic process of generating a LaTeX document by using `latexmk`
 * AutoCompletion for `\ref`, `\cite`, `\include`, `\input`, `\includegrpahics` etc...
 * Keybinds for mathematics symbols, e.g. `` `a `` types `\alpha`.
-* Backward and forward sync of different PDF viewers
+* Backward and forward sync of various PDF viewers
 * Automatch for `()`, `[]`, `{}`, `\(\)`, `\(\)`, `\{\}`, `\left` - `\right` pairs, `$$` and quotation marks.
-* Multi files project support
-* Comprehensive LaTeX syntax, particularly, correctly handle `\newcommand{\bg}{\begin{align}}`
 * More…
 
-###Wiki
+### Wiki
 
-- [Installation](https://github.com/randy3k/Latex-Plus/wiki/Installation)
+- [Installation](https://github.com/randy3k/LaTeXBox/wiki/Installation)
+- [User Manual](https://github.com/randy3k/LaTeXBox/wiki/User Manual)
+- [Project Setup](https://github.com/randy3k/LaTeXBox/wiki/Project-Setup)
+- [LaTeXBox Options](https://github.com/randy3k/LaTeXBox/wiki/Options)
+- [BracketHighlighter Settings](https://github.com/randy3k/LaTeXBox/wiki/BracketHighlighter-settings)
 
-- [User Manual](https://github.com/randy3k/Latex-Plus/wiki/User Manual)
+### Sublime Text 2 compatibility
 
-- [Project Setup](https://github.com/randy3k/Latex-Plus/wiki/Project-Setup)
-
-- [Latex-Plus Options](https://github.com/randy3k/Latex-Plus/wiki/Latex-Plus-Options)
-
-- [BracketHighlighter Settings](https://github.com/randy3k/Latex-Plus/wiki/BracketHighlighter-settings)
-
-### Syntax files
-
-If you are only intrested in the syntax file, check [LaTeX-Extended](https://github.com/randy3k/LaTeX-Extended).
-
-### ST2 compartibility
 While it is possible to backward port to ST2,  I would rather keep it ST3 only for easier maintenance.
 
-###License
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+### License
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+```text
+    LaTeXBox Package for Sublime Text
+    Copyright (C) 2016 Randy Lai
 
-You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+    This program is free software; you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation; either version 2 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License along
+    with this program; if not, write to the Free Software Foundation, Inc.,
+    51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+```
