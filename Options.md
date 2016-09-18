@@ -4,7 +4,7 @@
 
 `forward_sync_on_success` - forward sync on success complication. Disabled when `view_on_success` is false.
 
-`cmd` - the build command for LaTeX-Plus
+`cmd` - the build command for LaTeXBox
 
     "cmd": [
             "latexmk", "-quiet", "-pdf", "-e",
@@ -44,7 +44,7 @@
     ],
 
 ### For OSX
-If LaTeX-Plus fails to find `latexmk`, please manually edit the path variable.
+If LaTeXBox fails to find `latexmk`, please manually edit the path variable.
 
 	"osx": {
         	// envirnoment path
@@ -55,7 +55,7 @@ If LaTeX-Plus fails to find `latexmk`, please manually edit the path variable.
 
 ### For Windows
 
-If LaTeX-Plus cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeX-Plus.sublime-settings" file.
+If LaTeXBox cannot find `latexmk` or `SumatraPDF`. Please edit the following in your user "LaTeXBox.sublime-settings" file.
 
 	"windows": {
         // envirnoment path
@@ -66,7 +66,7 @@ If LaTeX-Plus cannot find `latexmk` or `SumatraPDF`. Please edit the following i
 	}
 
 ### For Linux
-It may happen that LaTeX-Plus fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeX-Plus.sublime-settings" file.
+It may happen that LaTeXBox fails to find `latexmk` or the sublime binary. Put the following in your user "LaTeXBox.sublime-settings" file.
 
 	"linux": {
         // envirnoment path

@@ -28,4 +28,4 @@ By adding the following line to each of the sub files
 
 
 
-If a project is not set up, upon building, LaTeX-Plus will search for `*.synctex.gz` or `*.pdf` to locate the main latex file.
+If a project is not set up, upon building, LaTeXBox will search for `*.synctex.gz` or `*.pdf` to locate the main latex file.

@@ -11,9 +11,9 @@ Table of contents
 
 * <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>b</kbd> to choose - force build the project
 
-* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeX-Plus: Clean auxiliary file` - clean most auxiliary files, excluding `.synctex.gz`
+* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeXBox: Clean auxiliary file` - clean most auxiliary files, excluding `.synctex.gz`
 
-* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeX-Plus: Clean auxiliary file (force)` - clean all auxiliary files (also look into subfolders).
+* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeXBox: Clean auxiliary file (force)` - clean all auxiliary files (also look into subfolders).
 
 ### View and Sync
 * <kbd>C</kbd>+<kbd>l</kbd>,<kbd>v</kbd> - view the PDF file
@@ -22,7 +22,7 @@ Table of contents
 
 ### Choose Build System
 
-* LaTeX-Plus provides way to define and choose the building command. One can define different build systems in the settings file and choose among them via the Command Palette "LaTeX-Plus: Choose Build System".
+* LaTeXBox provides way to define and choose the building command. One can define different build systems in the settings file and choose among them via the Command Palette "LaTeXBox: Choose Build System".
 
 ## 2. LaTeX Commands
 ### AutoCompletion 
