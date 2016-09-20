@@ -1,4 +1,4 @@
-For those who are interested in getting [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter) to work, please put the following to `bh_core.sublime-settings`.
+For those who are interested in getting [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter) to work, please put the following to `bh_core.sublime-settings`. Pre-3119 users should see [this](https://github.com/randy3k/LaTeXBox/wiki/BracketHighlighter-settings/bb94c208a46f0daeab60200034f1bea9a63db52b).
 
 ![](https://raw.githubusercontent.com/wiki/randy3k/LaTeXBox/bh.png)
 
