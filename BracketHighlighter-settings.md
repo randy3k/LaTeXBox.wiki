@@ -6,9 +6,9 @@ For those who are interested in getting [BracketHighlighter](https://github.com/
 {
     "user_scope_brackets": [
         {
-            "name": "latexmath_inline",
-            "open": "((?<!\\\\)\\$)",
-            "close": "((?<!\\\\)\\$)",
+            "name": "latexmath_block",
+            "open": "((?<!\\\\)\\$\\$)",
+            "close": "((?<!\\\\)\\$\\$)",
             "style": "default",
             "scopes": ["text.tex.latex meta.environment.math"],
             "sub_bracket_search": "true",
