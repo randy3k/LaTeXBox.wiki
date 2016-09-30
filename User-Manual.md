@@ -5,13 +5,14 @@ Table of contents
 ## 1. Basics
 <kbd>C</kbd> Stands for <kbd>Command</kbd> for OSX and <kbd>Ctrl</kbd> for Windows and Linux.
 
+LaTeXBox adopts the LaTeXTools approach to define keybinds. The default keybind <kbd>C</kbd>+<kbd>l</kbd> which selects current line is remapped to <kbd>C</kbd>+<kbd>l</kbd>,<kbd>C</kbd>+<kbd>l</kbd>.
 
 ### Build and Clean
 * <kbd>C</kbd>+<kbd>b</kbd> - build the project, `latexmk` does not compile if there are no modifications
 
 * <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>b</kbd> to choose - force build the project
 
-* <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeXBox: Clean auxiliary file` - clean most auxiliary files, excluding `.synctex.gz`
+* <kbd>C</kbd>+<kbd>l</kbd>+<kbd>backspace</kbd> - clean most auxiliary files, excluding `.synctex.gz`
 
 * <kbd>C</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd> and choose `LaTeXBox: Clean auxiliary file (force)` - clean all auxiliary files (also look into subfolders).
 
@@ -32,6 +33,9 @@ Table of contents
  * \ref - search over the whole project for available labels
  * \cite - search over the bib files for citations
  * If the cursor is at an empty line, this command will close any unclosed environment.
+
+### Wrap selection in begin end pair
+* <kbd>C</kbd>+<kbd>l</kbd>,<kbd>e</kbd> - this command will wrap the current selection by a pair of begin and end pair.
 
 ## 3. AutoMatch Pairs
 The following is activated when `auto_match_enabled` is `true`.
