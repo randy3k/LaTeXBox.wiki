@@ -77,23 +77,21 @@ Keys                                   | Mappings
 <kbd>\`</kbd>,<kbd>2</kbd>            | `\sqrt{}`
 <kbd>\`</kbd>,<kbd>6</kbd>            | `\partial`
 <kbd>\`</kbd>,<kbd>8</kbd>            | `\infity`
-<kbd>&lt;</kbd>,<kbd>&lt;</kbd>               | `\ll`
-<kbd>&gt;</kbd>,<kbd>&gt;</kbd>             | `\gg`
 
 Keys                                   | Mappings
 --------                               | -----------------
-<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>&lt;space&gt;</kbd>               | `\leftarrow`
-<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&lt;space&gt;</kbd> | `\longleftarrow`
-<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>&lt;space&gt;</kbd>               | `\Leftarrow`
-<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&lt;space&gt;</kbd> | `\Longleftarrow`
-<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>               | `\rightarrow`
-<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>| `\longrightarrow`
-<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>               | `\Rightarrow`
-<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd> | `\Longrightarrow`
-<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>               | `\leftrightarrow`
-<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>| `\longleftrightarrow`
-<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd>               | `\Leftrightarrow`
-<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;space&gt;</kbd> | `\Longleftrightarrow`
+<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\leftarrow`
+<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&lt;tab&gt;</kbd> | `\longleftarrow`
+<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\Leftarrow`
+<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&lt;tab&gt;</kbd> | `\Longleftarrow`
+<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\rightarrow`
+<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>| `\longrightarrow`
+<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\Rightarrow`
+<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd> | `\Longrightarrow`
+<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\leftrightarrow`
+<kbd>&lt;</kbd>,<kbd>-</kbd>,<kbd>-</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>| `\longleftrightarrow`
+<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd>               | `\Leftrightarrow`
+<kbd>&lt;</kbd>,<kbd>=</kbd>,<kbd>=</kbd>,<kbd>&gt;</kbd>,<kbd>&lt;tab&gt;</kbd> | `\Longleftrightarrow`
 
 ###Greek letters
 
